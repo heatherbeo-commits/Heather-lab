@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Home - Private Home</title>
+<style>
+:root{--bg:#eef3f1;--ink:#12312b;--house:#12473c;--light:#ffd166;--on:#f4fbf8;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0c1a17;--ink:#dcebe6;--house:#173f36;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+header{background:var(--house);color:var(--on);text-align:center;padding:72px 20px 48px;
+ clip-path:polygon(50% 0,100% 56px,100% 100%,0 100%,0 56px)}
+h1{font-size:clamp(2rem,8vw,3.5rem);line-height:1.1;margin:12px 0}
+main{max-width:620px;margin:auto;padding:32px 20px}
+h2{font-size:1.4rem;margin-bottom:8px}
+dl div{padding:16px 0;border-bottom:1px solid #7f9c9455}
+dt{font-weight:700}
+.cta{margin-top:32px;background:var(--light);color:#12312b;border-radius:16px;padding:24px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <p>Smart Home - Private Home</p>
+  <h1>Your home. Your data.</h1>
+  <p>Manage your home devices on your own local network, designed to send nothing to the internet.</p>
+</header>
+<main>
+  <video controls playsinline preload="metadata" src="private-home-ad.mp4" style="width:100%;border-radius:16px;margin-bottom:32px"></video>
+  <h2>Built around privacy</h2>
+  <dl>
+    <div><dt>Works offline</dt><dd>The web interface loads nothing from remote servers.</dd></div>
+    <div><dt>Protected sign-in</dt><dd>Password rules and limits on failed login attempts.</dd></div>
+    <div><dt>Roles for your household</dt><dd>Decide what each user is allowed to do.</dd></div>
+    <div><dt>Devices and assessment</dt><dd>Keep track of your devices and see an assessment score.</dd></div>
+    <div><dt>Activity history</dt><dd>See who did what.</dd></div>
+    <div><dt>Backup and restore</dt><dd>Save your data and bring it back when you need it.</dd></div>
+  </dl>
+  <section class="cta">
+    <h2>Keep your smart home private</h2>
+    <p>Ask us for a demo:<br><a href="mailto:heatherbeo@gmail.com" style="color:#12312b;font-weight:700">heatherbeo@gmail.com</a></p>
+  </section>
+</main>
+</body>
+</html>
